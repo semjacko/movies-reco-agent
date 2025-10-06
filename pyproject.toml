@@ -1,0 +1,11 @@
+[project]
+name = "movies-agent"
+version = "0.1.0"
+description = "Add your description here"
+readme = "README.md"
+requires-python = ">=3.13"
+dependencies = [
+    "arize-phoenix-otel>=0.13.1",
+    "openinference-instrumentation-pydantic-ai>=0.1.5",
+    "pydantic-ai>=1.0.10",
+]
